@@ -1,0 +1,10 @@
+^C:\USERS\USER\DOCUMENTS\SEM 6\ASSIGN3\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/USER/Documents/sem 6/assign3" "-BC:/Users/USER/Documents/sem 6/assign3/build" --check-stamp-file "C:/Users/USER/Documents/sem 6/assign3/build/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
